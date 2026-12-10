@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Dependencies
+
+- Bump Cocoa SDK (iOS and Mac) from v8.53.2 to v9.37.0 ([#252](https://github.com/asdlei99/sentry-unreal/pull/252))
+  - [changelog](https://github.com/getsentry/sentry-cocoa/blob/main/CHANGELOG.md#9370)
+  - [diff](https://github.com/getsentry/sentry-cocoa/compare/8.53.2...9.37.0)
+
 ## 1.0.0-beta.7
 
 ### Fixes
